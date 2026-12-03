@@ -40,7 +40,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
           <Link
             href="/design"
             onClick={onItemClick}
-            className="inline-flex items-center gap-2 text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
+            className="inline-flex items-center gap-2 font-ui text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
           >
             모두 보기 <span aria-hidden>↗</span>
           </Link>
@@ -58,7 +58,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
                   onClick={onItemClick}
                   className="group flex items-baseline justify-between gap-3 py-2 border-b border-foreground/8 hover:border-foreground/30 transition-colors"
                 >
-                  <span className="text-[14px] text-foreground group-hover:text-primary transition-colors">
+                  <span className="font-ui text-[14px] text-foreground group-hover:text-primary transition-colors">
                     {topic.title}
                   </span>
                   <span className="text-[10px] tracking-[1px] uppercase text-foreground/35">
@@ -84,7 +84,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
                 Component
               </span>
               <div>
-                <p className="text-base md:text-lg font-normal tracking-[-0.5px] leading-[1.2] text-foreground mb-1.5 group-hover:opacity-70 transition-opacity">
+                <p className="font-ui text-base md:text-lg font-normal tracking-[-0.5px] leading-[1.2] text-foreground mb-1.5 group-hover:opacity-70 transition-opacity">
                   {comp.name}
                 </p>
                 {/* 설명이 한 줄인 카드(Modal)만 이름이 내려앉지 않도록 두 줄 높이를 항상 확보한다 */}

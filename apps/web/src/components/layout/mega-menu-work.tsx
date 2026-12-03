@@ -34,7 +34,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
             <Link
               href="/work"
               onClick={onItemClick}
-              className="inline-flex items-center gap-2 text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
+              className="inline-flex items-center gap-2 font-ui text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
             >
               모두 보기 <span aria-hidden>↗</span>
             </Link>

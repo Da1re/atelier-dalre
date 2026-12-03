@@ -64,11 +64,30 @@
   h1,
   h2,
   h3,
+  h4,
   button,
   summary,
   nav a {
     font-family: var(--font-ui);
     letter-spacing: 0;
+  }
+
+  /* HS활공굴림은 Medium까지만 있어서 같은 색 외곽선을 덧그려 굵게 보이게 한다. 장식 글꼴에는 외곽선을 지운다 */
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  summary,
+  nav a,
+  .font-ui {
+    -webkit-text-stroke: 0.035em currentColor;
+  }
+  .font-display,
+  .font-serif,
+  .font-mono,
+  .deco-title {
+    -webkit-text-stroke: 0;
   }
 
   a {
@@ -284,4 +303,10 @@ body {
     animation-duration: 0s !important;
     animation-delay: 0s !important;
   }
+}
+
+/* HS활공굴림은 글자가 높아서 원래 글꼴에 맞춘 좁은 줄 간격(leading-[0.95] 등)이면 두 줄 제목이 붙는다.
+   유틸리티보다 앞서야 해서 층(layer) 밖에 둔다. 장식 제목(히어로 영문·테이프 제목)은 그대로 */
+:is(h1, h2, h3, h4):not(.font-display, .deco-title) {
+  line-height: 1.22;
 }
