@@ -29,7 +29,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
             </p>
             <h3
               className="font-normal tracking-[-1px] md:tracking-[-2px] text-foreground leading-[0.95]"
-              style={{ fontSize: "clamp(28px, 3.5vw, 48px)" }}
+              style={{ fontSize: "clamp(24px, 3vw, 40px)" }}
             >
               Design System
             </h3>

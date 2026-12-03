@@ -93,7 +93,7 @@ export function CarouselSlide({ project, index, total }: CarouselSlideProps) {
         </p>
         <h3
           className="font-normal tracking-[-1px] md:tracking-[-3px] leading-[1.02] mb-4 transition-opacity group-hover:opacity-70"
-          style={{ fontSize: "clamp(30px, 5.5vw, 72px)" }}
+          style={{ fontSize: "clamp(26px, 4.6vw, 60px)" }}
         >
           {project.title}
         </h3>
