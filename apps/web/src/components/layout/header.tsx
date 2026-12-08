@@ -15,7 +15,7 @@ import { MegaMenuDesign } from "./mega-menu-design";
 import { MegaMenuWork } from "./mega-menu-work";
 import { ThemeToggle } from "./theme-toggle";
 
-type MenuKey = "home" | "about" | "work" | "design";
+type MenuKey = "home" | "about" | "work" | "side" | "design";
 
 interface MenuItem {
   key: MenuKey;
@@ -28,6 +28,7 @@ const MENU_LIST: MenuItem[] = [
   { key: "home", label: "Home", path: "/", hasMegaMenu: false },
   { key: "about", label: "About", path: "/about", hasMegaMenu: false },
   { key: "work", label: "Work", path: "/work", hasMegaMenu: true },
+  { key: "side", label: "Side Projects", path: "/side-projects", hasMegaMenu: false },
   { key: "design", label: "Design System", path: "/design", hasMegaMenu: true },
 ];
 
@@ -122,7 +123,7 @@ export const Header = () => {
 
           <div
             className={clsx(
-              "hidden md:grid transition-[grid-template-rows] ease-out",
+              "hidden lg:grid transition-[grid-template-rows] ease-out",
               activeMenu ? "duration-400" : "duration-650",
             )}
             style={{ gridTemplateRows: activeMenu ? "1fr" : "0fr" }}
@@ -199,7 +200,7 @@ function DesktopNav({
     <nav
       ref={ref}
       className={clsx(
-        "hidden md:flex flex-1 justify-center items-center transition-[filter] duration-300",
+        "hidden lg:flex flex-1 justify-center items-center transition-[filter] duration-300",
         className,
       )}
     >
@@ -246,7 +247,7 @@ interface MenuButtonProps {
 function MenuButton({ open, onToggle }: MenuButtonProps) {
   return (
     <button
-      className="md:hidden flex flex-col justify-center gap-1.25 w-6 h-6 bg-transparent border-0 cursor-pointer"
+      className="lg:hidden flex flex-col justify-center gap-1.25 w-6 h-6 bg-transparent border-0 cursor-pointer"
       type="button"
       aria-label={open ? "메뉴 닫기" : "메뉴 열기"}
       aria-expanded={open}
@@ -295,7 +296,7 @@ function MobileNav({ open, onClose }: MobileNavProps) {
     <>
       <div
         className={clsx(
-          "fixed inset-0 bg-foreground/20 z-40 md:hidden transition-opacity duration-300",
+          "fixed inset-0 bg-foreground/20 z-40 lg:hidden transition-opacity duration-300",
           open
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none",
@@ -306,7 +307,7 @@ function MobileNav({ open, onClose }: MobileNavProps) {
         data-mobile-nav
         inert={!open}
         className={clsx(
-          "fixed top-0 right-0 h-full w-72 z-45 md:hidden flex flex-col pt-20 pb-10 px-8 bg-background/95 backdrop-blur-[20px] transition-transform duration-400",
+          "fixed top-0 right-0 h-full w-72 z-45 lg:hidden flex flex-col pt-20 pb-10 px-8 bg-background/95 backdrop-blur-[20px] transition-transform duration-400",
           open ? "translate-x-0" : "translate-x-full",
         )}
       >
