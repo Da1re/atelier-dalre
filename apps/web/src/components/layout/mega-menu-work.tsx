@@ -23,7 +23,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
               </p>
               <h3
                 className="font-normal tracking-[-1px] md:tracking-[-2px] text-foreground leading-[0.95]"
-                style={{ fontSize: "clamp(28px, 3.5vw, 48px)" }}
+                style={{ fontSize: "clamp(24px, 3vw, 40px)" }}
               >
                 Work
               </h3>
@@ -34,7 +34,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
             <Link
               href="/work"
               onClick={onItemClick}
-              className="inline-flex items-center gap-2 text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
+              className="inline-flex items-center gap-2 font-ui text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
             >
               모두 보기 <span aria-hidden>↗</span>
             </Link>

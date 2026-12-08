@@ -85,7 +85,7 @@ export default async function DesignDetailPage({ params }: Props) {
           </div>
           <h1
             className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-4"
-            style={{ fontSize: "clamp(40px, 7vw, 88px)" }}
+            style={{ fontSize: "clamp(34px, 6vw, 72px)" }}
           >
             {comp.name}
           </h1>

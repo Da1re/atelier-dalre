@@ -1,13 +1,16 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
+
+function subscribeNever() {
+  return () => {};
+}
 
 export const ThemeToggle = () => {
   const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
+  // 저장된 테마는 브라우저만 안다. 서버 렌더·하이드레이션 땐 false라 자리만 잡고, 그 뒤 true로 다시 그려 아이콘이 서버와 어긋나지 않게 한다
+  const mounted = useSyncExternalStore(subscribeNever, () => true, () => false);
 
   if (!mounted) return <div className="w-8 h-8" />;
 

@@ -14,7 +14,7 @@ interface TapeTitleProps {
 
 export function TapeTitle({ children }: TapeTitleProps) {
   return (
-    <h2 className="relative isolate inline-block ml-[-0.12em] px-[0.32em] pt-[0.06em] pb-[0.02em] text-[clamp(36px,7vw,70px)] font-normal tracking-[0.01em]">
+    <h2 className="deco-title relative isolate inline-block ml-[-0.12em] px-[0.32em] pt-[0.06em] pb-[0.02em] text-[clamp(36px,7vw,70px)] font-normal tracking-[0.01em]">
       <span
         aria-hidden="true"
         className="absolute inset-x-0 top-[14%] bottom-[8%] -z-10 rotate-[-1.6deg]"

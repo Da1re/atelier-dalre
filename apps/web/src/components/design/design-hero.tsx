@@ -16,7 +16,7 @@ export function DesignHero() {
     <div className="mb-16 border-b border-foreground/10 pb-15">
       <h1
         className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-6"
-        style={{ fontSize: "clamp(36px, 7vw, 80px)" }}
+        style={{ fontSize: "clamp(30px, 6vw, 66px)" }}
       >
         Design System
       </h1>

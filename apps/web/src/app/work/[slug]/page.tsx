@@ -59,7 +59,7 @@ export default async function WorkDetailPage({ params }: Props) {
               )}
             </div>
             <h1
-              className="text-[56px] font-normal tracking-[-3px] leading-none mb-4"
+              className="text-[46px] font-normal tracking-[-3px] leading-none mb-4"
               style={{ color: fg }}
             >
               {project.title}

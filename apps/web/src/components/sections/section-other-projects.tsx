@@ -2,6 +2,7 @@
 
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -24,7 +25,6 @@ const OTHER_PROJECTS = [
 export const SectionOtherProjects = () => {
   const imgBoxRef = useRef<HTMLDivElement>(null);
   const [currentImg, setCurrentImg] = useState(OTHER_PROJECTS[0].imgSrc);
-  const [visible, setVisible] = useState(false);
   const posRef = useRef({ x: 0, y: 0 });
 
   useEffect(() => {
@@ -34,7 +34,6 @@ export const SectionOtherProjects = () => {
 
     const handleMouseOver = (i: number) => () => {
       setCurrentImg(OTHER_PROJECTS[i].imgSrc);
-      setVisible(true);
       gsap.killTweensOf(imgBox);
       gsap.fromTo(
         imgBox,
@@ -57,7 +56,6 @@ export const SectionOtherProjects = () => {
         scale: 0,
         opacity: 0,
         duration: 0.3,
-        onComplete: () => setVisible(false),
       });
     };
 
@@ -93,7 +91,7 @@ export const SectionOtherProjects = () => {
             key={i}
             className="border-b border-foreground p-2.5 cursor-none flex items-center justify-between gap-3"
           >
-            <h3 className="font-normal tracking-[-0.5px] md:tracking-[-1px]" style={{ fontSize: "clamp(22px, 6vw, 40px)" }}>
+            <h3 className="font-normal tracking-[-0.5px] md:tracking-[-1px]" style={{ fontSize: "clamp(20px, 5vw, 34px)" }}>
               {project.title}
             </h3>
             <div className="flex items-center gap-6 md:gap-10 shrink-0">
@@ -116,9 +114,13 @@ export const SectionOtherProjects = () => {
           transformOrigin: "top left",
         }}
       >
-        <img
+        {/* 마우스를 올려야 보이는 미리보기라 지연 로딩이 끼면 첫 hover에 빈 칸이 보인다. 그래서 예전 img처럼 바로 받는다 */}
+        <Image
           src={currentImg}
           alt=""
+          width={400}
+          height={225}
+          loading="eager"
           style={{
             width: "fit-content",
             height: "auto",

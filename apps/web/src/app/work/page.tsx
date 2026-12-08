@@ -33,7 +33,7 @@ export default function WorkPage() {
       <div className="mb-20">
         <h1
           className="font-normal tracking-[-3px] md:tracking-[-5px] text-foreground leading-[0.9]"
-          style={{ fontSize: "clamp(56px, 10vw, 100px)" }}
+          style={{ fontSize: "clamp(48px, 8.5vw, 84px)" }}
         >
           Work
         </h1>
@@ -102,7 +102,7 @@ export default function WorkPage() {
                     className="font-normal tracking-[-1px] md:tracking-[-3px] leading-[1.05] mb-4 group-hover:opacity-70 transition-opacity"
                     style={{
                       color: c.fg,
-                      fontSize: "clamp(28px, 5vw, 64px)",
+                      fontSize: "clamp(24px, 4.2vw, 52px)",
                     }}
                   >
                     {HERO_PROJECT.title}
@@ -192,7 +192,7 @@ export default function WorkPage() {
 
                   <div>
                     <h3
-                      className="text-xl md:text-3xl font-normal tracking-[-0.5px] md:tracking-[-1.5px] leading-[1.1] mb-2.5 group-hover:opacity-70 transition-opacity"
+                      className="text-lg md:text-2xl font-normal tracking-[-0.5px] md:tracking-[-1.5px] leading-[1.1] mb-2.5 group-hover:opacity-70 transition-opacity"
                       style={{ color: c.fg }}
                     >
                       {project.title}
