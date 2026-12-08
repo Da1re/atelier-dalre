@@ -2,6 +2,7 @@ import { SectionDesign } from "@/components/sections/section-design";
 import { SectionHero } from "@/components/sections/section-hero/section-hero";
 import { SectionIn } from "@/components/sections/section-in";
 import { SectionWork } from "@/components/sections/section-work";
+import { SectionWriting } from "@/components/sections/section-writing";
 
 export default function MainPage() {
   return (
@@ -10,6 +11,7 @@ export default function MainPage() {
       <SectionIn />
       <SectionDesign />
       <SectionWork />
+      <SectionWriting />
     </div>
   );
 }
