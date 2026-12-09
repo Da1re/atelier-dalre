@@ -41,7 +41,7 @@ export function RetrospectiveBody({
   }
 
   return (
-    <div className="grid grid-cols-[1fr_280px] gap-12">
+    <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_280px] md:gap-12">
       <div className="max-w-180">
         {paragraphs.map((para, i) => (
           <div key={i} className="mb-5">
@@ -59,7 +59,7 @@ export function RetrospectiveBody({
           </div>
         ))}
       </div>
-      <aside className="sticky top-30 self-start">
+      <aside className="md:sticky md:top-30 md:self-start">
         <h3 className="text-[11px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-1">
           Key Themes
         </h3>

@@ -1,0 +1,21 @@
+import Link from 'next/link'
+import type { ReactNode } from 'react'
+
+interface DetailShellProps {
+  backHref: string
+  backLabel: string
+  children: ReactNode
+}
+
+export function DetailShell({ backHref, backLabel, children }: DetailShellProps) {
+  return (
+    <div className="pt-30 pb-25 max-w-screen-2xl mx-auto w-full">
+      <div className="px-5 md:px-15 mb-10">
+        <Link href={backHref} className="text-[13px] text-foreground/40 hover:text-foreground transition-colors">
+          {backLabel}
+        </Link>
+      </div>
+      {children}
+    </div>
+  )
+}

@@ -16,7 +16,7 @@ export default function AboutPage() {
         <p className="text-[13px] font-semibold tracking-[3px] text-foreground/40 uppercase mb-4">
           About
         </p>
-        <h1 className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-8" style={{ fontSize: "clamp(40px, 6.8vw, 66px)" }}>
+        <h1 className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-8" style={{ fontSize: "clamp(48px, 8vw, 80px)" }}>
           유수빈
         </h1>
         <div className="max-w-2xl">

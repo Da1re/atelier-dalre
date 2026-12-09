@@ -12,6 +12,14 @@ export interface ProjectLink {
   href: string
 }
 
+export interface ProjectScreenshot {
+  src: string
+  alt: string
+  caption: string
+  width: number
+  height: number
+}
+
 export interface Project {
   slug: string
   title: string
@@ -31,6 +39,7 @@ export interface Project {
   textColor?: string
   siteUrl?: string
   relatedLinks?: ProjectLink[]
+  screenshots?: ProjectScreenshot[]
   tag: string
   heroBadge?: string
   starred?: boolean

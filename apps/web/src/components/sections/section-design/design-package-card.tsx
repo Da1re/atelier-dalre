@@ -26,7 +26,7 @@ export function DesignPackageCard() {
         <div>
           <h3
             className="font-normal tracking-[-1px] md:tracking-[-3px] leading-[1.05] mb-4 transition-opacity group-hover:opacity-70"
-            style={{ fontSize: "clamp(24px, 3.7vw, 46px)" }}
+            style={{ fontSize: "clamp(28px, 4.4vw, 56px)" }}
           >
             디자인시스템 패키지화
           </h3>

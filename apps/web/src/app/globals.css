@@ -3,22 +3,6 @@
 @import "./fonts/pretendard.css";
 @import "tailwindcss";
 
-/* HS활공굴림(토활공): 인쇄·웹사이트·임베딩·BI/CI·OFL 모두 허용, 글꼴 파일 자체의 유료 판매만 금지.
-   출처: 배포처 이용 범위 https://blog.naver.com/hp0/224471962233 (2026-12-02 확인).
-   Bold 파일은 일부 'ㅋ' 음절에 가는 대각선이 있어 싣지 않고, 600·700은 브라우저가 Medium을 굵게 그린다 */
-@font-face {
-  font-family: "HSHwalgongGulim";
-  src: url("/fonts/hs-hwalgong-gulim-regular.otf") format("opentype");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "HSHwalgongGulim";
-  src: url("/fonts/hs-hwalgong-gulim-medium.otf") format("opentype");
-  font-weight: 500;
-  font-display: swap;
-}
-
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
@@ -30,9 +14,7 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-paper: var(--paper);
   --color-ink: var(--ink);
-  /* 읽는 본문은 Pretendard, 제목·메뉴·버튼은 HS활공굴림(ui). 히어로 영문·세리프·테이프 글씨·코드체 같은 장식은 그대로 */
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, system-ui, sans-serif;
-  --font-ui: "HSHwalgongGulim", "Pretendard Variable", Pretendard, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --font-display: "Unbounded", "Pretendard Variable", sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
@@ -60,36 +42,6 @@
 }
 
 @layer base {
-  /* 제목·메뉴·버튼은 HS활공굴림. 장식 글꼴(font-display·font-serif·테이프 제목)을 쓰는 곳은 그 클래스가 이긴다 */
-  h1,
-  h2,
-  h3,
-  h4,
-  button,
-  summary,
-  nav a {
-    font-family: var(--font-ui);
-    letter-spacing: 0;
-  }
-
-  /* HS활공굴림은 Medium까지만 있어서 같은 색 외곽선을 덧그려 굵게 보이게 한다. 장식 글꼴에는 외곽선을 지운다 */
-  h1,
-  h2,
-  h3,
-  h4,
-  button,
-  summary,
-  nav a,
-  .font-ui {
-    -webkit-text-stroke: 0.035em currentColor;
-  }
-  .font-display,
-  .font-serif,
-  .font-mono,
-  .deco-title {
-    -webkit-text-stroke: 0;
-  }
-
   a {
     color: inherit;
     text-decoration: none;
@@ -303,10 +255,4 @@ body {
     animation-duration: 0s !important;
     animation-delay: 0s !important;
   }
-}
-
-/* HS활공굴림은 글자가 높아서 원래 글꼴에 맞춘 좁은 줄 간격(leading-[0.95] 등)이면 두 줄 제목이 붙는다.
-   유틸리티보다 앞서야 해서 층(layer) 밖에 둔다. 장식 제목(히어로 영문·테이프 제목)은 그대로 */
-:is(h1, h2, h3, h4):not(.font-display, .deco-title) {
-  line-height: 1.22;
 }
