@@ -42,7 +42,7 @@ export function ProjectCover({ project, companyLabel = 'Company' }: ProjectCover
         )}
       </div>
       <h1
-        className="text-[46px] font-normal tracking-[-3px] leading-none mb-4"
+        className="text-[clamp(36px,10vw,56px)] font-normal tracking-[-3px] leading-none mb-4"
         style={{ color: fg }}
       >
         {project.title}

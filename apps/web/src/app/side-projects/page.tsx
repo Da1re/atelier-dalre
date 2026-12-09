@@ -12,7 +12,7 @@ export default function SideProjectsPage() {
       <div className="mb-20">
         <h1
           className="font-normal tracking-[-3px] md:tracking-[-5px] text-foreground leading-[0.9]"
-          style={{ fontSize: "clamp(48px, 8.5vw, 84px)" }}
+          style={{ fontSize: "clamp(56px, 10vw, 100px)" }}
         >
           Side Projects
         </h1>

@@ -69,7 +69,7 @@ export default async function SystemTopicPage({ params }: Props) {
           </p>
           <h1
             className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-5"
-            style={{ fontSize: "clamp(30px, 5vw, 60px)" }}
+            style={{ fontSize: "clamp(36px, 6vw, 72px)" }}
           >
             {found.title}
           </h1>

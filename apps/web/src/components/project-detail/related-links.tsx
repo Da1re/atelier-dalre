@@ -42,7 +42,7 @@ function LinkChip({ link }: LinkChipProps) {
       href={link.href}
       target={behavior.target}
       rel={behavior.rel}
-      className="inline-flex items-center gap-1.5 font-ui text-[13px] font-semibold px-4 py-2 rounded-full border border-primary/25 text-primary hover:bg-primary hover:text-background transition-colors"
+      className="inline-flex items-center gap-1.5 text-[13px] font-semibold px-4 py-2 rounded-full border border-primary/25 text-primary hover:bg-primary hover:text-background transition-colors"
     >
       {link.label}
       <span aria-hidden>{behavior.arrow}</span>

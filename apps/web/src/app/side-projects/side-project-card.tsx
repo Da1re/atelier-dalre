@@ -54,7 +54,7 @@ export function SideProjectCard({ project }: SideProjectCardProps) {
 
       <div>
         <h2
-          className="text-lg md:text-2xl font-normal tracking-[-0.5px] md:tracking-[-1.5px] leading-[1.1] mb-2.5 group-hover:opacity-70 transition-opacity"
+          className="text-xl md:text-3xl font-normal tracking-[-0.5px] md:tracking-[-1.5px] leading-[1.1] mb-2.5 group-hover:opacity-70 transition-opacity"
           style={{ color: c.fg }}
         >
           {project.title}

@@ -91,7 +91,7 @@ export const SectionOtherProjects = () => {
             key={i}
             className="border-b border-foreground p-2.5 cursor-none flex items-center justify-between gap-3"
           >
-            <h3 className="font-normal tracking-[-0.5px] md:tracking-[-1px]" style={{ fontSize: "clamp(20px, 5vw, 34px)" }}>
+            <h3 className="font-normal tracking-[-0.5px] md:tracking-[-1px]" style={{ fontSize: "clamp(22px, 6vw, 40px)" }}>
               {project.title}
             </h3>
             <div className="flex items-center gap-6 md:gap-10 shrink-0">
