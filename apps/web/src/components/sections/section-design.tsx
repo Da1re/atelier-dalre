@@ -24,7 +24,7 @@ export function SectionDesign() {
           <DesignTopicSteps />
           <Link
             href="/design"
-            className="text-[12px] text-foreground/50 hover:text-primary transition-colors self-end"
+            className="text-[12px] text-foreground/65 hover:text-primary transition-colors self-end"
           >
             컴포넌트 {ALL_COMPONENTS.length}개 →
           </Link>

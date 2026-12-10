@@ -25,7 +25,7 @@ export function SectionWriting() {
 function WritingList() {
   if (WRITING_POSTS.length === 0) {
     return (
-      <p className="py-10 text-center text-sm text-foreground/50 border-y border-foreground/10">
+      <p className="py-10 text-center text-sm text-foreground/65 border-y border-foreground/10">
         첫 글 준비 중
       </p>
     );
@@ -45,7 +45,7 @@ function WritingList() {
               {post.title}
               <span className="sr-only">(새 창)</span>
             </h3>
-            <span className="font-mono text-[11.5px] text-foreground/55">
+            <span className="font-mono text-[11.5px] text-foreground/65">
               {post.date}
             </span>
           </a>

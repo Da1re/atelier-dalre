@@ -9,11 +9,11 @@ export function SystemTopicGrid() {
           <h2 className="text-2xl font-normal tracking-[-0.5px] text-foreground">
             System
           </h2>
-          <span className="text-xs text-foreground/40 font-mono">
+          <span className="text-xs text-foreground/65 font-mono">
             {SYSTEM_TOPICS.length}
           </span>
         </div>
-        <p className="text-xs text-foreground/40">
+        <p className="text-xs text-foreground/65">
           패키지화하면서 내린 판단과 배운 것
         </p>
       </div>
@@ -32,7 +32,7 @@ export function SystemTopicGrid() {
               <h3 className="text-lg font-medium tracking-[-0.3px] text-foreground mb-2">
                 {topic.title}
               </h3>
-              <p className="text-[13px] text-foreground/55 leading-[1.7]">
+              <p className="text-[13px] text-foreground/65 leading-[1.7]">
                 {topic.summary}
               </p>
             </div>
@@ -40,13 +40,13 @@ export function SystemTopicGrid() {
               {topic.notes.slice(0, 2).map((note) => (
                 <li
                   key={note.title}
-                  className="text-[12px] text-foreground/45 pl-3 relative truncate"
+                  className="text-[12px] text-foreground/65 pl-3 relative truncate"
                 >
                   <span className="absolute left-0 top-1.75 w-1 h-1 rounded-full bg-foreground/30" />
                   {note.title}
                 </li>
               ))}
-              <li className="text-[12px] text-foreground/35 pl-3">
+              <li className="text-[12px] text-foreground/65 pl-3">
                 노트 {topic.notes.length}개 →
               </li>
             </ul>

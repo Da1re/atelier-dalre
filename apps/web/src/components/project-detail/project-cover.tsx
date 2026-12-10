@@ -9,8 +9,8 @@ function coverColors(textColor?: string) {
   const isDark = !!textColor
   return {
     fg: textColor ?? 'var(--foreground)',
-    fgMuted: isDark ? 'rgba(255,255,255,0.5)' : 'color-mix(in srgb, var(--foreground) 50%, transparent)',
-    fgSub: isDark ? 'rgba(255,255,255,0.6)' : 'color-mix(in srgb, var(--foreground) 60%, transparent)',
+    fgMuted: isDark ? 'rgba(255,255,255,0.5)' : 'color-mix(in srgb, var(--foreground) 65%, transparent)',
+    fgSub: isDark ? 'rgba(255,255,255,0.6)' : 'color-mix(in srgb, var(--foreground) 65%, transparent)',
     borderColor: isDark ? 'rgba(255,255,255,0.15)' : 'color-mix(in srgb, var(--foreground) 10%, transparent)',
   }
 }

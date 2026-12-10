@@ -5,7 +5,7 @@ interface TechStackSectionProps {
 export function TechStackSection({ techStack }: TechStackSectionProps) {
   return (
     <div className="px-5 md:px-15 mb-15">
-      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-4">
+      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/65 uppercase mb-4">
         Tech Stack
       </h2>
       <div className="flex flex-wrap gap-2">

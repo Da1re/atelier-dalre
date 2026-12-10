@@ -24,7 +24,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
       <div className="grid grid-cols-12 gap-6 md:gap-10">
         <div className="col-span-12 md:col-span-3 flex flex-col justify-between gap-6">
           <div>
-            <p className="text-[10px] font-semibold tracking-[3px] uppercase text-foreground/40 mb-3">
+            <p className="text-[10px] font-semibold tracking-[3px] uppercase text-foreground/65 mb-3">
               Internal · Package
             </p>
             <h3
@@ -33,7 +33,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
             >
               Design System
             </h3>
-            <p className="text-xs text-foreground/50 mt-3 leading-[1.6]">
+            <p className="text-xs text-foreground/65 mt-3 leading-[1.6]">
               KRDS · 접근성 기반. 설치형 패키지로 분리한 기록.
             </p>
           </div>
@@ -47,7 +47,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
         </div>
 
         <div className="col-span-12 md:col-span-3">
-          <p className="text-[10px] font-semibold tracking-[2px] uppercase text-foreground/40 mb-3">
+          <p className="text-[10px] font-semibold tracking-[2px] uppercase text-foreground/65 mb-3">
             System
           </p>
           <ul className="flex flex-col gap-1">
@@ -61,7 +61,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
                   <span className="text-[14px] text-foreground group-hover:text-primary transition-colors">
                     {topic.title}
                   </span>
-                  <span className="text-[10px] tracking-[1px] uppercase text-foreground/35">
+                  <span className="text-[10px] tracking-[1px] uppercase text-foreground/65">
                     {topic.eyebrow}
                   </span>
                 </Link>
@@ -80,7 +80,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
               className="group relative rounded-[10px] border border-foreground/10 bg-foreground/3 hover:border-foreground/25 hover:bg-foreground/6 p-5 min-h-24 @2xl:min-h-52 flex flex-col justify-end @2xl:justify-between transition-all"
             >
               <span className="absolute top-3.5 right-3.5 w-1.5 h-1.5 rounded-full bg-foreground/30" />
-              <span className="hidden @2xl:inline text-[10px] font-semibold tracking-[2px] uppercase text-foreground/40">
+              <span className="hidden @2xl:inline text-[10px] font-semibold tracking-[2px] uppercase text-foreground/65">
                 Component
               </span>
               <div>
@@ -88,7 +88,7 @@ export function MegaMenuDesign({ onItemClick }: MegaMenuDesignProps) {
                   {comp.name}
                 </p>
                 {/* 설명이 한 줄인 카드(Modal)만 이름이 내려앉지 않도록 두 줄 높이를 항상 확보한다 */}
-                <p className="text-[11px] text-foreground/55 leading-normal line-clamp-2 min-h-[2lh] text-pretty">
+                <p className="text-[11px] text-foreground/65 leading-normal line-clamp-2 min-h-[2lh] text-pretty">
                   {comp.desc}
                 </p>
               </div>

@@ -2,15 +2,24 @@
 
 import { useCarouselAutoplay } from "@/hooks/use-carousel-autoplay";
 import { CAROUSEL_PROJECTS } from "@/models/project-data";
-import { useEffect, useRef, type KeyboardEvent } from "react";
+import { useEffect, useRef, type FocusEvent, type KeyboardEvent } from "react";
 import { CarouselControls } from "./carousel-controls";
 import { CarouselSlide } from "./carousel-slide";
 import { getTrackStep, moveTrack } from "./carousel-track";
 
 export function FeaturedCarousel() {
   const count = CAROUSEL_PROJECTS.length;
-  const { index, playing, fillRef, goTo, next, prev, toggle, setHovered } =
-    useCarouselAutoplay({ count });
+  const {
+    index,
+    playing,
+    fillRef,
+    goTo,
+    next,
+    prev,
+    toggle,
+    setHovered,
+    setFocused,
+  } = useCarouselAutoplay({ count });
   const trackRef = useRef<HTMLDivElement>(null);
   const settleRef = useRef<number | undefined>(undefined);
   const fromRef = useRef(index);
@@ -36,16 +45,28 @@ export function FeaturedCarousel() {
   };
 
   const handleKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
+    setFocused(true);
     if (e.key === "ArrowRight") next();
     if (e.key === "ArrowLeft") prev();
   };
 
+  const handleFocus = (e: FocusEvent<HTMLDivElement>) =>
+    setFocused(e.target.matches(":focus-visible"));
+
+  const handleBlur = (e: FocusEvent<HTMLDivElement>) => {
+    if (e.currentTarget.contains(e.relatedTarget)) return;
+    setFocused(false);
+  };
+
   return (
     <div
+      role="region"
       aria-roledescription="carousel"
       aria-label="주요 프로젝트"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
+      onFocus={handleFocus}
+      onBlur={handleBlur}
       onKeyDown={handleKeyDown}
     >
       <div
