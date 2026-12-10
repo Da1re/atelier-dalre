@@ -17,10 +17,10 @@ const getColors = (project: Project) => {
   const fg = project.textColor ?? "var(--foreground)";
   const fgMuted = isDark
     ? "rgba(255,255,255,0.6)"
-    : "color-mix(in srgb, var(--foreground) 60%, transparent)";
+    : "color-mix(in srgb, var(--foreground) 65%, transparent)";
   const fgSubtle = isDark
     ? "rgba(255,255,255,0.4)"
-    : "color-mix(in srgb, var(--foreground) 40%, transparent)";
+    : "color-mix(in srgb, var(--foreground) 65%, transparent)";
   const tagBg = isDark
     ? "rgba(255,255,255,0.15)"
     : "color-mix(in srgb, var(--background) 85%, transparent)";
@@ -37,14 +37,14 @@ export default function WorkPage() {
         >
           Work
         </h1>
-        <p className="text-xl text-foreground/50 mt-5">
+        <p className="text-xl text-foreground/65 mt-5">
           {PROJECTS.length}개의 프로젝트 — 프론트엔드 개발자로서의 기록
         </p>
       </div>
 
       {HERO_PROJECT && (
         <div className="mb-5">
-          <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/40 uppercase mb-6">
+          <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase mb-6">
             Highlight
           </h2>
           {(() => {
@@ -59,7 +59,7 @@ export default function WorkPage() {
 
                 <div className="pr-10 md:pr-14">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="text-[10px] font-semibold tracking-[3px] uppercase text-primary">
+                    <span className="text-[10px] font-semibold tracking-[3px] uppercase text-primary-strong">
                       ★ Featured
                     </span>
                   </div>
@@ -158,7 +158,7 @@ export default function WorkPage() {
 
       {LARGE_PROJECTS.length > 0 && (
         <div className="mb-20">
-          <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/40 uppercase mb-6">
+          <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase mb-6">
             Featured
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -248,7 +248,7 @@ export default function WorkPage() {
       )}
 
       <div>
-        <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/40 uppercase mb-6">
+        <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase mb-6">
           All Projects
         </h2>
         <ul className="border-t border-foreground/10">
@@ -259,7 +259,7 @@ export default function WorkPage() {
                 className="group flex items-center justify-between py-6 px-2 hover:px-4 hover:bg-foreground/3 transition-all rounded-lg"
               >
                 <div className="flex items-center gap-6">
-                  <span className="text-sm text-foreground/55 font-mono w-7 shrink-0">
+                  <span className="text-sm text-foreground/65 font-mono w-7 shrink-0">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <ProjectMark starred={project.starred} />
@@ -267,16 +267,16 @@ export default function WorkPage() {
                     <h3 className="text-xl font-normal text-foreground tracking-[-0.5px]">
                       {project.title}
                     </h3>
-                    <p className="text-[13px] text-foreground/40 mt-0.5">
+                    <p className="text-[13px] text-foreground/65 mt-0.5">
                       {project.subtitle}
                     </p>
                   </div>
                 </div>
                 <div className="flex items-center gap-8">
-                  <span className="text-xs text-foreground/40 hidden md:block">
+                  <span className="text-xs text-foreground/65 hidden md:block">
                     {project.tag}
                   </span>
-                  <span className="text-xs text-foreground/40 hidden md:block">
+                  <span className="text-xs text-foreground/65 hidden md:block">
                     {project.period}
                   </span>
                   <span className="text-base text-foreground/30 group-hover:translate-x-1 transition-transform">

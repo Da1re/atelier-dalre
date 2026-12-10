@@ -57,7 +57,7 @@ export default async function SystemTopicPage({ params }: Props) {
           <Link
             href="/design"
             transitionTypes={["nav-back"]}
-            className="text-[13px] text-foreground/40 hover:text-foreground transition-colors"
+            className="text-[13px] text-foreground/65 hover:text-foreground transition-colors"
           >
             ← Design System 목록으로
           </Link>
@@ -73,7 +73,7 @@ export default async function SystemTopicPage({ params }: Props) {
           >
             {found.title}
           </h1>
-          <p className="text-base md:text-lg text-foreground/60 leading-[1.7] max-w-3xl">
+          <p className="text-base md:text-lg text-foreground/65 leading-[1.7] max-w-3xl">
             {found.summary}
           </p>
         </div>

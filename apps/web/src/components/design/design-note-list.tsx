@@ -16,10 +16,10 @@ export function DesignNoteList({
   return (
     <div>
       <div className="flex items-baseline gap-3 mb-8">
-        <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/55 font-medium">
+        <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/65 font-medium">
           {heading}
         </h2>
-        <span className="text-[11px] text-foreground/55 font-mono">
+        <span className="text-[11px] text-foreground/65 font-mono">
           {eyebrow}
         </span>
       </div>
@@ -30,7 +30,7 @@ export function DesignNoteList({
             className="rounded-[14px] border border-foreground/10 bg-foreground/2 p-6 md:p-7"
           >
             <div className="flex items-center gap-3 mb-3.5">
-              <span className="flex items-center justify-center w-7 h-7 rounded-full bg-primary/10 text-primary text-[12px] font-semibold tabular-nums shrink-0">
+              <span className="flex items-center justify-center w-7 h-7 rounded-full bg-primary/10 text-primary-strong text-[12px] font-semibold tabular-nums shrink-0">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="text-[15px] md:text-base font-semibold text-foreground leading-snug">

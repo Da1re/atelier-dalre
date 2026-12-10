@@ -34,12 +34,12 @@ export const BADGE_LABEL: Record<ComponentBadge, string> = {
 };
 
 const BADGE_CLASS: Record<ComponentBadge, string> = {
-  original: "bg-primary/10 text-primary border-primary/20",
+  original: "bg-primary/10 text-primary-strong border-primary/20",
   migrated: "bg-foreground/5 text-foreground/70 border-foreground/15",
   polished:
     "bg-foreground/[0.03] text-foreground/65 border-dashed border-foreground/20",
   retired:
-    "bg-foreground/5 text-foreground/45 border-foreground/10 line-through decoration-foreground/30",
+    "bg-foreground/5 text-foreground/65 border-foreground/10 line-through decoration-foreground/30",
   deprecated:
     "bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/20",
 };

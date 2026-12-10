@@ -20,7 +20,7 @@ export function DesignHero() {
       >
         Design System
       </h1>
-      <p className="text-base text-foreground/60 max-w-2xl leading-[1.8]">
+      <p className="text-base text-foreground/65 max-w-2xl leading-[1.8]">
         <Link
           href="https://www.krds.go.kr/html/site/index.html"
           target="_blank"
@@ -42,7 +42,7 @@ export function DesignHero() {
             key={stat.label}
             className="p-5 rounded-[10px] border border-foreground/10 bg-foreground/2 last:col-span-2 sm:last:col-span-1"
           >
-            <p className="text-[11px] tracking-[2px] uppercase text-foreground/40 mb-2">
+            <p className="text-[11px] tracking-[2px] uppercase text-foreground/65 mb-2">
               {stat.label}
             </p>
             <p

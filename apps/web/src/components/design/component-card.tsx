@@ -21,7 +21,7 @@ const CARD_CLASS: Record<CardTone, string> = {
   polished:
     "border-foreground/10 hover:border-foreground/25 hover:bg-foreground/3",
   retired:
-    "border-dashed border-foreground/15 opacity-60 hover:opacity-100 hover:border-foreground/30",
+    "border-dashed border-foreground/15 hover:border-foreground/30",
   deprecated: "border-amber-500/25 bg-amber-500/3 hover:border-amber-500/50",
   plain: "border-foreground/8 hover:border-foreground/20 hover:bg-foreground/2",
 };
@@ -30,7 +30,7 @@ const NAME_CLASS: Record<CardTone, string> = {
   original: "text-primary",
   migrated: "text-foreground/80",
   polished: "text-foreground/75",
-  retired: "text-foreground/60 line-through decoration-foreground/30",
+  retired: "text-foreground/65 line-through decoration-foreground/30",
   deprecated: "text-foreground/80",
   plain: "text-foreground group-hover:text-foreground/70",
 };
@@ -62,7 +62,7 @@ export function ComponentCard({ component }: ComponentCardProps) {
       >
         {component.name}
       </p>
-      <p className="text-[12px] lg:text-[13px] text-foreground/40 leading-normal text-pretty">
+      <p className="text-[12px] lg:text-[13px] text-foreground/65 leading-normal text-pretty">
         {component.desc}
       </p>
     </Link>

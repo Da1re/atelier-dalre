@@ -11,7 +11,7 @@ export function RelatedLinks({ links, title = 'Design Notes' }: RelatedLinksProp
 
   return (
     <div className="px-5 md:px-15 mb-15">
-      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-6">
+      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/65 uppercase mb-6">
         {title}
       </h2>
       <ul className="flex flex-wrap gap-2.5">

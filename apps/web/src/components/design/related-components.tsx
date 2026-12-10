@@ -17,7 +17,7 @@ export function RelatedComponents({ slugs }: RelatedComponentsProps) {
 
   return (
     <div className="mt-16 pt-12 border-t border-foreground/10">
-      <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/40 font-medium mb-6">
+      <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/65 font-medium mb-6">
         관련 컴포넌트
       </h2>
       <div className="grid grid-cols-2 md:grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-3">

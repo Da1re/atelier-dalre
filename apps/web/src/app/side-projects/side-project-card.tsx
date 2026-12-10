@@ -11,10 +11,10 @@ function cardColors(textColor?: string) {
     fg: textColor ?? "var(--foreground)",
     fgMuted: isDark
       ? "rgba(255,255,255,0.6)"
-      : "color-mix(in srgb, var(--foreground) 60%, transparent)",
+      : "color-mix(in srgb, var(--foreground) 65%, transparent)",
     fgSubtle: isDark
       ? "rgba(255,255,255,0.4)"
-      : "color-mix(in srgb, var(--foreground) 40%, transparent)",
+      : "color-mix(in srgb, var(--foreground) 65%, transparent)",
     tagBg: isDark
       ? "rgba(255,255,255,0.15)"
       : "color-mix(in srgb, var(--background) 85%, transparent)",

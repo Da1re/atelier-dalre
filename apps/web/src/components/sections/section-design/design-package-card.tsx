@@ -19,7 +19,7 @@ export function DesignPackageCard() {
           <p className="text-[10px] font-semibold tracking-[3px] uppercase">
             <span className="text-[#4d7a3a]">★</span> Latest · Internal Package
           </p>
-          <p className="text-xs font-semibold tracking-[2px] uppercase opacity-60 mt-3">
+          <p className="text-xs font-semibold tracking-[2px] uppercase opacity-75 mt-3">
             2026.08 ~ 2026.10 · KRDS · KWCAG 2.2
           </p>
         </div>
@@ -44,7 +44,7 @@ export function DesignPackageCard() {
             key={stat.label}
             className="md:flex-1 md:py-4 md:first:pt-0 md:border-t-[1.5px] md:first:border-t-0 border-current/25"
           >
-            <dt className="text-[11px] tracking-[2px] uppercase opacity-60 mb-1">
+            <dt className="text-[11px] tracking-[2px] uppercase opacity-75 mb-1">
               {stat.label}
             </dt>
             <dd className="text-2xl md:text-5xl font-normal tracking-[-1px]">
