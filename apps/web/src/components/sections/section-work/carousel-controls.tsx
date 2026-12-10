@@ -62,7 +62,7 @@ export function CarouselControls({
   return (
     <div className="flex items-center justify-center md:justify-between mt-5">
       <div className="flex items-center gap-3">
-        <div className="flex items-center gap-2.5 px-4 h-11 rounded-full bg-foreground/8">
+        <div className="flex items-center gap-0.5 px-2 h-11 rounded-full bg-foreground/8">
           {dots.map((i) => {
             const isActive = i === index;
             return (
@@ -72,18 +72,19 @@ export function CarouselControls({
                 aria-label={`${i + 1}번째 프로젝트`}
                 aria-current={isActive || undefined}
                 onClick={() => onSelect(i)}
-                className={
-                  isActive
-                    ? "relative w-10 h-2 rounded-full bg-foreground/20 overflow-hidden transition-[width] duration-300"
-                    : "w-2 h-2 rounded-full bg-foreground/30 hover:bg-foreground/60 transition-colors"
-                }
+                className={`group/dot flex items-center justify-center h-6 transition-[width] duration-300 ${isActive ? "w-14" : "w-6"}`}
               >
                 {isActive && (
-                  <span
-                    ref={fillRef}
-                    className="absolute inset-0 origin-left rounded-full bg-foreground"
-                    style={{ transform: "scaleX(var(--progress, 0))" }}
-                  />
+                  <span className="relative w-10 h-2 rounded-full bg-foreground/20 overflow-hidden">
+                    <span
+                      ref={fillRef}
+                      className="absolute inset-0 origin-left rounded-full bg-foreground"
+                      style={{ transform: "scaleX(var(--progress, 0))" }}
+                    />
+                  </span>
+                )}
+                {!isActive && (
+                  <span className="w-2 h-2 rounded-full bg-foreground/30 group-hover/dot:bg-foreground/60 transition-colors" />
                 )}
               </button>
             );
