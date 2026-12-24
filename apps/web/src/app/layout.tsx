@@ -1,6 +1,5 @@
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
-import { Loading } from "@/components/layout/loading";
 import { ScrollToTop } from "@/components/layout/scroll-to-top";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { pageMetadata, SITE_URL } from "@/models/site-meta";
@@ -29,7 +28,6 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <ThemeProvider attribute="class" defaultTheme="light" disableTransitionOnChange>
-          <Loading />
           <Header />
           <main className="flex-1">
             {children}
