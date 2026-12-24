@@ -152,6 +152,58 @@ const RAW_PROJECTS: Project[] = [
     tag: "Design System / Package",
   },
   {
+    slug: "ai-qa-platform",
+    title: "사내 문서 기반 AI 질의응답 플랫폼",
+    subtitle: "고객사 납품 · AI 질의응답 채팅과 운영 관리자 화면",
+    company: "(주)세이코어",
+    period: "2026.10 ~ 현재",
+    status: "in-progress",
+    size: "large",
+    priority: "large",
+    contribution: "프론트엔드 단독 담당 (사용자·관리자 앱, 공용 패키지, 이미지 빌드 CI)",
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "React Query",
+      "Zustand",
+      "SSE",
+      "pnpm workspace",
+      "Docker",
+      "GitLab CI",
+    ],
+    highlights: [
+      {
+        title: "폐쇄망 납품을 위한 이미지 빌드와 배포 흐름",
+        description:
+          "운영 서버가 외부 네트워크에 닿지 않아, 빌드는 사내망에서 끝내고 이미지만 넘기는 구조에 맞춤. Next.js standalone 출력과 멀티 스테이지 Dockerfile로 런타임 이미지에는 서버 파일만 남기고, 사내 패키지는 표준 프레임워크의 vendor tgz 방식을 적용해 레지스트리 없이 설치되게 함. 서버 주소 같은 환경별 값은 빌드에 넣지 않고 실행할 때 환경변수로 받음. GitLab CI는 MR 검사(린트·타입·빌드), 개발 서버 자동 배포, 고객사 개발환경용 이미지 빌드·등록까지 맡음. 이미지 전달과 운영 서버 실행은 백엔드 담당.",
+      },
+      {
+        title: "BFF 중계와 세션 쿠키 기반 로그인 게이트",
+        description:
+          "인증은 백엔드가 심는 세션 쿠키 하나로 동작. 브라우저가 백엔드를 직접 부르지 않도록 Route Handler로 중계 경로를 두고, 요청 쿠키·응답 Set-Cookie·SSE 스트림을 그대로 넘기게 함. 운영 도메인이 바뀌어도 백엔드 설정을 따로 하지 않아도 되게 중계 헤더를 정리함. 페이지 진입은 proxy에서 세션 쿠키 유무로 로그인 화면에 보내고, 401은 fetch 래퍼 한 곳에서 받아 로그인 뒤 보던 화면으로 돌아오게 해서 화면 코드에 인증 분기를 두지 않음.",
+      },
+      {
+        title: "블록 단위 답변 렌더링과 끊긴 답변 복구",
+        description:
+          "AI 답변은 마크다운이 아니라 백엔드가 정한 여덟 가지 블록(문단·목록·표·카드 등)의 목록으로 옴. 블록 종류와 컴포넌트를 묶은 맵으로 그리고, 모르는 종류는 대체 문단으로 보여 줌. 이 렌더러를 공용 패키지로 옮겨 관리자 로그 상세에서도 같은 모양으로 씀. SSE 이벤트는 React Query 캐시에 바로 반영하고, 연결이 끊겨도 서버는 답변을 끝까지 만들기 때문에 질문 상태를 주기적으로 조회해, 생성이 끝나면 새로고침 없이 완성된 답변으로 채움.",
+      },
+      {
+        title: "참고 문서·폴더 권한 관리 화면",
+        description:
+          "AI가 참고하는 문서를 관리하는 화면. 폴더 패널은 탐색기처럼 들어가고 나오는 방식이고, 보이는 위치를 주소 쿼리 하나에서 계산해 새로고침해도 같은 자리가 열림. 조각(청크)이 아주 많은 문서는 한 번에 받으면 화면이 멈춰서 백엔드에 페이지 나눔을 요청했고, 바뀐 API에 맞춰 무한 스크롤로 이어 받음. 폴더 권한 표는 하위 폴더를 켜면 상위도 켜지는 기획 규칙을 화면에서 계산하고, 저장 직전에 최신 목록을 다시 받아 바뀐 칸만 합친 뒤 적용 진행률을 보여 줌. 관리자 화면은 시안이 데스크톱 하나였지만 노트북·모바일 폭까지 처음부터 같이 맞춤.",
+      },
+    ],
+    retrospective: undefined,
+    retroKeywords: [
+      "폐쇄망 이미지 빌드",
+      "BFF 중계 · 세션 쿠키 게이트",
+      "블록 답변 렌더링 · 끊긴 답변 복구",
+    ],
+    coverColor: "color-mix(in srgb, var(--foreground) 4%, transparent)",
+    accentColor: "var(--primary)",
+    tag: "AI Chat / Admin",
+  },
+  {
     slug: "scoa-workmate",
     title: "SCOA WorkMate",
     subtitle: "자사 AI 어시스턴트 — SSE 기반 스트리밍 채팅 시스템",
@@ -335,7 +387,7 @@ const RAW_PROJECTS: Project[] = [
     size: "large",
     priority: "large",
     starred: true,
-    contribution: "프론트엔드 신규 구축, 계획서 작성·제출 흐름 담당",
+    contribution: "프론트엔드 신규 구축, 계획서 작성·제출 흐름 담당, 웹 접근성은 혼자 맡아 품질인증 획득",
     siteUrl: "https://inspection.sportsafety.or.kr/",
     techStack: [
       "React",
@@ -372,7 +424,7 @@ const RAW_PROJECTS: Project[] = [
       {
         title: "웹 접근성(KWCAG) 대응 — 키보드 조작·초점 관리·시맨틱 보강",
         description:
-          "Select를 WAI-ARIA combobox 패턴으로 키보드 조작 가능하게 재구성하고, 전체메뉴 드로어 초점 관리, nav 랜드마크 이름, 폼 라벨 연결·라디오 그룹·오류 발생 시 초점 이동, Tab aria-controls·Table caption·알림 inert, 캘린더 대체 입력 경로 안내 등 KWCAG 2.2 자체 체크리스트 항목을 사용자 앱과 디자인시스템 양쪽에서 함께 보강.",
+          "Select를 WAI-ARIA combobox 패턴으로 키보드 조작 가능하게 재구성하고, 전체메뉴 드로어 초점 관리, nav 랜드마크 이름, 폼 라벨 연결·라디오 그룹·오류 발생 시 초점 이동, Tab aria-controls·Table caption·알림 inert, 캘린더 대체 입력 경로 안내 등 KWCAG 2.2 자체 체크리스트 항목을 사용자 앱과 디자인시스템 양쪽에서 함께 보강. 웹 접근성 작업은 혼자 맡았고, 인증 심사의 보완 요청까지 반영해 사이트가 품질인증(WA 인증마크)을 받음.",
       },
       {
         title: "디자인시스템 패키지 전환 & 에디터 이식",
@@ -405,6 +457,7 @@ const RAW_PROJECTS: Project[] = [
 function displayRank(slug: string) {
   const order = [
     "design-system-package",
+    "ai-qa-platform",
     "scoa-workmate",
     "gwacheon-science",
     "sports-safety",

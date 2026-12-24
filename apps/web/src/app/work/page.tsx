@@ -160,13 +160,14 @@ export default function WorkPage() {
             Featured
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {LARGE_PROJECTS.map((project) => {
+            {LARGE_PROJECTS.map((project, i) => {
               const c = getColors(project);
+              const wide = i === 0 && LARGE_PROJECTS.length % 2 === 1;
               return (
                 <Link
                   key={project.slug}
                   href={`/work/${project.slug}`}
-                  className="group relative rounded-[10px] overflow-hidden min-h-80 md:min-h-95 flex flex-col justify-between p-6 md:p-10 cursor-pointer transition-transform duration-300 hover:scale-[1.015] hover:z-10"
+                  className={`group relative rounded-[10px] overflow-hidden min-h-80 md:min-h-95 flex flex-col justify-between p-6 md:p-10 cursor-pointer transition-transform duration-300 hover:scale-[1.015] hover:z-10 ${wide ? "md:col-span-2" : ""}`}
                   style={{ backgroundColor: project.coverColor }}
                 >
                   <div>
