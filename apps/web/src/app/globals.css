@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Unbounded:wght@700;800&family=Instrument+Serif:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500&text=0&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Lexend:wght@300;400;500;600;700;800&family=Yellowtail&family=Abril+Fatface&family=Bebas+Neue&family=Unbounded:wght@700;800&family=Instrument+Serif:ital@0;1&display=swap");
 /* Pretendard(SIL OFL 1.1, public/fonts/pretendard/LICENSE.txt). 화면에 나온 글자가 든 조각만 받도록 유니코드 범위로 나눈 92개 파일 */
 @import "./fonts/pretendard.css";
 @import "tailwindcss";
@@ -16,7 +17,11 @@
   --color-paper: var(--paper);
   --color-ink: var(--ink);
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-mono: "Chivo Mono", "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-lexend: Lexend, "Pretendard Variable", Pretendard, sans-serif;
+  --font-script: Yellowtail, cursive;
+  --font-abril: "Abril Fatface", Georgia, serif;
+  --font-bebas: "Bebas Neue", sans-serif;
   --font-display: "Unbounded", "Pretendard Variable", sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
 }
@@ -255,5 +260,352 @@ body {
   ::view-transition-new(.nav-back) {
     animation-duration: 0s !important;
     animation-delay: 0s !important;
+  }
+}
+
+@keyframes k-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes k-pop {
+  from {
+    scale: 0.6;
+    opacity: 0;
+  }
+}
+@keyframes k-stk {
+  from {
+    scale: 0;
+  }
+}
+@keyframes k-up {
+  from {
+    translate: 0 1.2em;
+    opacity: 0;
+  }
+}
+@keyframes k-rise {
+  from {
+    translate: 0 60px;
+    opacity: 0;
+  }
+}
+@keyframes k-flip {
+  from {
+    rotate: -40deg;
+    scale: 0.3;
+    opacity: 0;
+  }
+}
+@keyframes k-sway {
+  0% {
+    rotate: 3deg;
+  }
+  25% {
+    rotate: -9deg;
+  }
+  50% {
+    rotate: -3deg;
+  }
+  75% {
+    rotate: -6deg;
+  }
+  100% {
+    rotate: -5deg;
+  }
+}
+@keyframes k-peek {
+  0%,
+  84%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  90% {
+    transform: rotateY(34deg);
+  }
+  95% {
+    transform: rotateY(-6deg);
+  }
+}
+@keyframes k-ray {
+  0%,
+  100% {
+    opacity: 0.25;
+    scale: 0.78;
+  }
+  45%,
+  60% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes k-blink {
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes k-tumble {
+  0% {
+    translate: 0 -2.2em;
+    rotate: calc(var(--kr) + 22deg);
+    opacity: 0;
+  }
+  100% {
+    translate: 0 var(--ky);
+    rotate: var(--kr);
+  }
+}
+@keyframes k-sweep {
+  from {
+    scale: 0 1;
+  }
+}
+@keyframes k-hd {
+  from {
+    scale: 1 0;
+    opacity: 0;
+  }
+}
+@keyframes k-drift {
+  from {
+    translate: 0 40px;
+    opacity: 0;
+  }
+}
+@keyframes k-fly {
+  from {
+    translate: -80% -30%;
+    rotate: -14deg;
+    opacity: 0;
+  }
+}
+@keyframes k-dsw {
+  0%,
+  14% {
+    rotate: var(--a);
+  }
+  42%,
+  62% {
+    rotate: var(--c);
+  }
+  90%,
+  100% {
+    rotate: var(--a);
+  }
+}
+@keyframes k-dtk {
+  0%,
+  38% {
+    translate: 0 0;
+  }
+  50%,
+  88% {
+    translate: -98px 0;
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+@keyframes k-dtt {
+  0%,
+  38% {
+    fill: #cde7a7;
+  }
+  50%,
+  88% {
+    fill: #e3e6ee;
+  }
+  100% {
+    fill: #cde7a7;
+  }
+}
+@keyframes k-dck {
+  0%,
+  38% {
+    stroke-dashoffset: 0;
+  }
+  46%,
+  92% {
+    stroke-dashoffset: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes k-daa {
+  50% {
+    translate: 0 -12px;
+    rotate: -3deg;
+  }
+}
+@keyframes k-dbt {
+  0%,
+  44% {
+    scale: 1;
+  }
+  50% {
+    scale: 0.92;
+  }
+  58%,
+  100% {
+    scale: 1;
+  }
+}
+@keyframes k-dbr {
+  0%,
+  44% {
+    fill: #e4ddff;
+  }
+  50%,
+  72% {
+    fill: #cfc2ff;
+  }
+  86%,
+  100% {
+    fill: #e4ddff;
+  }
+}
+@keyframes k-dcur {
+  0%,
+  6% {
+    translate: 90px 70px;
+  }
+  40% {
+    translate: 0 0;
+    scale: 1;
+  }
+  47% {
+    translate: 0 0;
+    scale: 0.84;
+  }
+  55% {
+    translate: 0 0;
+    scale: 1;
+  }
+  78% {
+    translate: 0 0;
+  }
+  100% {
+    translate: 90px 70px;
+  }
+}
+@keyframes k-pss {
+  0%,
+  20% {
+    stroke-dashoffset: 0.67;
+  }
+  30%,
+  46% {
+    stroke-dashoffset: 0.33;
+  }
+  56%,
+  88% {
+    stroke-dashoffset: 0;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0.67;
+  }
+}
+@keyframes k-ps3 {
+  0%,
+  26% {
+    fill: #fff;
+    stroke: #9fb3e3;
+  }
+  32%,
+  88% {
+    fill: #6f8fd8;
+    stroke: #6f8fd8;
+  }
+  96%,
+  100% {
+    fill: #fff;
+    stroke: #9fb3e3;
+  }
+}
+@keyframes k-ps4 {
+  0%,
+  52% {
+    fill: #fff;
+    stroke: #9fb3e3;
+  }
+  58%,
+  88% {
+    fill: #6f8fd8;
+    stroke: #6f8fd8;
+  }
+  96%,
+  100% {
+    fill: #fff;
+    stroke: #9fb3e3;
+  }
+}
+@keyframes k-pty {
+  0%,
+  4% {
+    scale: 0 1;
+  }
+  22%,
+  90% {
+    scale: 1 1;
+  }
+  96%,
+  100% {
+    scale: 0 1;
+  }
+}
+@keyframes k-pck {
+  0%,
+  58% {
+    stroke-dashoffset: 1;
+  }
+  66%,
+  90% {
+    stroke-dashoffset: 0;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes k-pbt {
+  0%,
+  72% {
+    scale: 1;
+  }
+  77% {
+    scale: 0.9;
+  }
+  84%,
+  100% {
+    scale: 1;
+  }
+}
+@keyframes k-pcl {
+  50% {
+    rotate: -7deg;
+  }
+}
+@keyframes k-fan {
+  from {
+    translate: var(--fx, 0) 0;
+    rotate: 0deg;
+  }
+}
+
+[data-kitsch] .group\/rv:not([data-go]) *,
+[data-kitsch] .group\/rv:not([data-go]) *::before,
+[data-kitsch] .group\/rv:not([data-go]) *::after {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-kitsch] *,
+  [data-kitsch] *::before,
+  [data-kitsch] *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }
