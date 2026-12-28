@@ -8,6 +8,7 @@ import {
   getComponentBySlug,
 } from "@/models/design-system-data";
 import { getComponentDoc } from "@/models/design-system-docs";
+import { pageMetadata } from "@/models/site-meta";
 import clsx from "clsx";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -26,10 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const comp = getComponentBySlug(slug);
   if (!comp) return { title: "Design System | Dalre" };
-  return {
-    title: `${comp.name} · Design System | Dalre`,
-    description: comp.desc,
-  };
+  return pageMetadata(`${comp.name} · Design System | Dalre`, comp.desc);
 }
 
 const toAdjacent = (slug: string, offset: number) => {

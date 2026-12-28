@@ -1,14 +1,13 @@
 import { ComponentCatalog } from "@/components/design/component-catalog";
 import { DesignHero } from "@/components/design/design-hero";
 import { SystemTopicGrid } from "@/components/design/system-topic-grid";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/models/site-meta";
 import { ViewTransition } from "react";
 
-export const metadata: Metadata = {
-  title: "Design System | Dalre",
-  description:
-    "사내 디자인시스템을 설치형 패키지로 분리하며 내린 설계 판단과 컴포넌트별 설계 노트",
-};
+export const metadata = pageMetadata(
+  "Design System | Dalre",
+  "사내 디자인시스템을 설치형 패키지로 분리하며 내린 설계 판단과 컴포넌트별 설계 노트",
+);
 
 export default function DesignPage() {
   return (

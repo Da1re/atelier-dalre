@@ -1,12 +1,9 @@
 import { SectionOtherProjects } from "@/components/sections/section-other-projects";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/models/site-meta";
 import Image from "next/image";
 import { CAREER, CERTIFICATIONS, EDUCATION, SKILLS } from "./models";
 
-export const metadata: Metadata = {
-  title: "About | Dalre",
-  description: "유수빈 — FE Developer",
-};
+export const metadata = pageMetadata("About | Dalre", "유수빈 — FE Developer");
 
 export default function AboutPage() {
   return (

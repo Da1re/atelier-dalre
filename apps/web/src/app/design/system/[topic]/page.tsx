@@ -7,6 +7,7 @@ import {
   getTopicBySlug,
   type SystemTopic,
 } from "@/models/design-topics";
+import { pageMetadata } from "@/models/site-meta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -24,10 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { topic } = await params;
   const found = getTopicBySlug(topic);
   if (!found) return { title: "Design System | Dalre" };
-  return {
-    title: `${found.title} · Design System | Dalre`,
-    description: found.summary,
-  };
+  return pageMetadata(`${found.title} · Design System | Dalre`, found.summary);
 }
 
 const toAdjacent = (topic: SystemTopic | null) => {
