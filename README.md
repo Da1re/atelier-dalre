@@ -55,7 +55,7 @@ atelier-dalre/
 │        ├─ components/
 │        │  ├─ layout/            # header, footer, mega-menu-*, theme-toggle
 │        │  ├─ home/              # 홈 섹션(hero, about, tools, index, chapter, projects, thanks)
-│        │  ├─ sections/          # 리디자인 전 홈 섹션(About의 Archive가 아직 씀)
+│        │  ├─ sections/          # About의 Archive(section-other-projects)
 │        │  ├─ project-detail/    # Work·Side Projects 상세가 함께 쓰는 섹션
 │        │  ├─ design/            # 디자인시스템 카탈로그·설계 노트
 │        │  ├─ providers/         # theme-provider

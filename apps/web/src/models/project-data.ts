@@ -485,9 +485,4 @@ export const SMALL_FEATURED_PROJECTS = PROJECTS.filter(
 );
 export const LIST_PROJECTS = PROJECTS.filter((p) => !p.priority);
 
-export const FEATURED_PROJECTS = PROJECTS.filter((p) => !!p.priority);
 export const OTHER_PROJECT_LIST = PROJECTS.filter((p) => !p.priority);
-
-export const CAROUSEL_PROJECTS: Project[] = FEATURED_PROJECTS.filter(
-  (project) => project.slug !== "design-system-package",
-);
