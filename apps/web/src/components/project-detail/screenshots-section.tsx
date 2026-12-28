@@ -32,7 +32,7 @@ export function ScreenshotsSection({ screenshots }: ScreenshotsSectionProps) {
 
   return (
     <div className="px-5 md:px-15 mb-15">
-      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-8">
+      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/65 uppercase mb-8">
         Screenshots
       </h2>
       <ul className="grid gap-6 md:grid-cols-2">
@@ -54,7 +54,7 @@ export function ScreenshotsSection({ screenshots }: ScreenshotsSectionProps) {
                 />
                 <span className="sr-only">크게 보기</span>
               </button>
-              <figcaption className="mt-3 text-[13px] text-foreground/60">
+              <figcaption className="mt-3 text-[13px] text-foreground/65">
                 {shot.caption}
               </figcaption>
             </figure>

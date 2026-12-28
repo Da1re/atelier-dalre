@@ -30,6 +30,7 @@ export function useCarouselAutoplay({
   const [index, setIndex] = useState(0);
   const [userPlaying, setUserPlaying] = useState<boolean | null>(null);
   const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
   const [hidden, setHidden] = useState(false);
   const fillRef = useRef<HTMLSpanElement>(null);
   const elapsedRef = useRef(0);
@@ -47,7 +48,7 @@ export function useCarouselAutoplay({
     return () => document.removeEventListener("visibilitychange", onVisibility);
   }, []);
 
-  const active = playing && !hovered && !hidden;
+  const active = playing && !hovered && !focused && !hidden;
 
   useEffect(() => {
     if (!active) return;
@@ -79,7 +80,20 @@ export function useCarouselAutoplay({
 
   const next = () => goTo(index + 1);
   const prev = () => goTo(index - 1);
-  const toggle = () => setUserPlaying(!playing);
+  const toggle = () => {
+    setUserPlaying(!playing);
+    setFocused(false);
+  };
 
-  return { index, playing, fillRef, goTo, next, prev, toggle, setHovered };
+  return {
+    index,
+    playing,
+    fillRef,
+    goTo,
+    next,
+    prev,
+    toggle,
+    setHovered,
+    setFocused,
+  };
 }

@@ -80,7 +80,7 @@ export const SectionOtherProjects = () => {
         <h2 className="uppercase font-normal tracking-[-3px] md:tracking-[-5px]" style={{ fontSize: "clamp(48px, 12vw, 100px)" }}>
           Archive
         </h2>
-        <p className="text-sm text-foreground/50 mt-2">
+        <p className="text-sm text-foreground/65 mt-2">
           직접 디자인한 로고
         </p>
       </div>
@@ -95,7 +95,7 @@ export const SectionOtherProjects = () => {
               {project.title}
             </h3>
             <div className="flex items-center gap-6 md:gap-10 shrink-0">
-              <p className="text-xs md:text-base text-foreground/60 hidden sm:block">{project.type}</p>
+              <p className="text-xs md:text-base text-foreground/65 hidden sm:block">{project.type}</p>
               <p className="text-xs md:text-base">{project.year}</p>
             </div>
           </li>

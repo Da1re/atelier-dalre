@@ -16,7 +16,7 @@ export default function SideProjectsPage() {
         >
           Side Projects
         </h1>
-        <p className="text-xl text-foreground/50 mt-5">
+        <p className="text-xl text-foreground/65 mt-5">
           직접 기획하고 만든 개인 프로젝트
         </p>
       </div>

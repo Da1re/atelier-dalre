@@ -218,7 +218,7 @@ function DesktopNav({
                   "group inline-flex flex-col items-center gap-1.5 px-5 py-2.5 text-[13px] font-medium tracking-tight transition-colors",
                   highlight
                     ? "text-foreground"
-                    : "text-foreground/60 hover:text-foreground",
+                    : "text-foreground/65 hover:text-foreground",
                 )}
               >
                 {item.label}
@@ -332,7 +332,7 @@ function MobileNav({ open, onClose }: MobileNavProps) {
             );
           })}
         </ul>
-        <p className="text-xs text-foreground/55 font-mono">© Dalre 2026</p>
+        <p className="text-xs text-foreground/65 font-mono">© Dalre 2026</p>
       </nav>
     </>
   );

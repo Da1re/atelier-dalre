@@ -20,7 +20,7 @@ export function SectionWork() {
       <FeaturedCarousel />
 
       <div className="mt-14 md:mt-20">
-        <h3 className="text-[13px] font-semibold tracking-[3px] text-foreground/40 uppercase mb-6">
+        <h3 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase mb-6">
           All Projects
         </h3>
         <ul className="border-t border-foreground/10">
@@ -30,7 +30,7 @@ export function SectionWork() {
                 href={`/work/${project.slug}`}
                 className="group grid grid-cols-[auto_1fr_auto] sm:grid-cols-[auto_auto_1fr_auto] items-center gap-3.5 md:gap-5 py-4 md:py-5 px-2 rounded-lg hover:bg-foreground/3 transition-colors cursor-pointer"
               >
-                <span className="hidden sm:block w-6.5 text-xs text-foreground/55 font-mono">
+                <span className="hidden sm:block w-6.5 text-xs text-foreground/65 font-mono">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <ProjectMark starred={project.starred} />
@@ -41,7 +41,7 @@ export function SectionWork() {
                   <span className="hidden sm:inline-flex px-3 py-1 rounded-full border-[1.5px] border-foreground/25 font-mono text-[11.5px] text-foreground/70">
                     {project.period}
                   </span>
-                  <span className="grid place-items-center w-8.5 h-8.5 rounded-full border-[1.5px] border-foreground/25 text-sm text-foreground/60 transition-colors group-hover:bg-foreground group-hover:text-background group-hover:border-transparent">
+                  <span className="grid place-items-center w-8.5 h-8.5 rounded-full border-[1.5px] border-foreground/25 text-sm text-foreground/65 transition-colors group-hover:bg-foreground group-hover:text-background group-hover:border-transparent">
                     →
                   </span>
                 </span>

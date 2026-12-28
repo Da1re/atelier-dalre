@@ -60,10 +60,10 @@ export function RetrospectiveBody({
         ))}
       </div>
       <aside className="md:sticky md:top-30 md:self-start">
-        <h3 className="text-[11px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-1">
+        <h3 className="text-[11px] font-semibold tracking-[2px] text-foreground/65 uppercase mb-1">
           Key Themes
         </h3>
-        <p className="text-[11px] text-foreground/35 italic mb-4">
+        <p className="text-[11px] text-foreground/65 italic mb-4">
           마우스를 올려보면 본문이 강조돼요
         </p>
         <ul className="space-y-2">
@@ -80,7 +80,7 @@ export function RetrospectiveBody({
                   color:
                     activeIndex === i
                       ? accentColor
-                      : 'color-mix(in srgb, var(--foreground) 60%, transparent)',
+                      : 'color-mix(in srgb, var(--foreground) 65%, transparent)',
                   backgroundColor:
                     pinnedIndex === i
                       ? `color-mix(in srgb, ${accentColor} 6%, transparent)`

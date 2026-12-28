@@ -66,7 +66,7 @@ export default async function DesignDetailPage({ params }: Props) {
           <Link
             href="/design"
             transitionTypes={["nav-back"]}
-            className="text-[13px] text-foreground/40 hover:text-foreground transition-colors"
+            className="text-[13px] text-foreground/65 hover:text-foreground transition-colors"
           >
             ← Design System 목록으로
           </Link>
@@ -75,7 +75,7 @@ export default async function DesignDetailPage({ params }: Props) {
         <div className="border-b border-foreground/10 pb-12 mb-12">
           <div className="flex flex-wrap items-center gap-3 mb-4">
             {groupOf && (
-              <span className="text-[11px] tracking-[2px] uppercase text-foreground/40 font-medium">
+              <span className="text-[11px] tracking-[2px] uppercase text-foreground/65 font-medium">
                 {groupOf.category}
               </span>
             )}
@@ -89,11 +89,11 @@ export default async function DesignDetailPage({ params }: Props) {
           >
             {comp.name}
           </h1>
-          <p className="text-base md:text-lg text-foreground/60 leading-[1.6]">
+          <p className="text-base md:text-lg text-foreground/65 leading-[1.6]">
             {comp.desc}
           </p>
           {comp.statusNote && (
-            <p className="text-sm text-foreground/45 mt-3">{comp.statusNote}</p>
+            <p className="text-sm text-foreground/65 mt-3">{comp.statusNote}</p>
           )}
         </div>
 
@@ -106,7 +106,7 @@ export default async function DesignDetailPage({ params }: Props) {
             )}
           >
             <section>
-              <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/40 font-medium mb-4">
+              <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/65 font-medium mb-4">
                 Overview
               </h2>
               <p className="text-[15px] md:text-base text-foreground/80 leading-[1.8]">
@@ -114,7 +114,7 @@ export default async function DesignDetailPage({ params }: Props) {
               </p>
             </section>
             <section>
-              <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/40 font-medium mb-4">
+              <h2 className="text-[11px] tracking-[2px] uppercase text-foreground/65 font-medium mb-4">
                 Features
               </h2>
               <ul className="flex flex-col gap-2.5">

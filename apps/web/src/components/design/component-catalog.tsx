@@ -24,7 +24,7 @@ export function ComponentCatalog() {
           {LEGEND.map((kind) => (
             <li
               key={kind}
-              className="inline-flex items-center gap-2 text-xs text-foreground/50"
+              className="inline-flex items-center gap-2 text-xs text-foreground/65"
             >
               <BadgeDot kind={kind} size="md" />
               {BADGE_LABEL[kind]}
@@ -40,11 +40,11 @@ export function ComponentCatalog() {
                 <h3 className="text-xl font-normal tracking-[-0.5px] text-foreground">
                   {group.category}
                 </h3>
-                <span className="text-xs text-foreground/40 font-mono">
+                <span className="text-xs text-foreground/65 font-mono">
                   {group.components.length}
                 </span>
               </div>
-              <p className="text-xs text-foreground/40">{group.description}</p>
+              <p className="text-xs text-foreground/65">{group.description}</p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-[repeat(auto-fill,minmax(15rem,1fr))] gap-3">
               {group.components.map((comp) => (

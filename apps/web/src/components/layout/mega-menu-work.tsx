@@ -18,7 +18,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
       <div className="grid grid-cols-12 gap-6 md:gap-10">
           <div className="col-span-12 md:col-span-3 flex flex-col justify-between gap-6">
             <div>
-              <p className="text-[10px] font-semibold tracking-[3px] uppercase text-foreground/40 mb-3">
+              <p className="text-[10px] font-semibold tracking-[3px] uppercase text-foreground/65 mb-3">
                 Selected Work
               </p>
               <h3
@@ -27,7 +27,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
               >
                 Work
               </h3>
-              <p className="text-xs text-foreground/50 mt-3 leading-[1.6]">
+              <p className="text-xs text-foreground/65 mt-3 leading-[1.6]">
                 프론트엔드 개발자로서의 기록.
               </p>
             </div>
@@ -49,14 +49,14 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
                 className="group relative rounded-[10px] overflow-hidden p-5 min-h-44 md:min-h-52 flex flex-col justify-between transition-all duration-200 hover:scale-[1.015]"
                 style={{ backgroundColor: project.coverColor }}
               >
-                <span className="text-[10px] font-semibold tracking-[2px] uppercase text-foreground/50">
+                <span className="text-[10px] font-semibold tracking-[2px] uppercase text-foreground/65">
                   {project.tag}
                 </span>
                 <div>
                   <h4 className="text-base md:text-lg font-normal tracking-[-0.5px] leading-[1.2] text-foreground mb-1.5 line-clamp-2 group-hover:opacity-70 transition-opacity">
                     {project.title}
                   </h4>
-                  <p className="text-[11px] text-foreground/55 leading-normal line-clamp-2">
+                  <p className="text-[11px] text-foreground/65 leading-normal line-clamp-2">
                     {project.subtitle}
                   </p>
                 </div>

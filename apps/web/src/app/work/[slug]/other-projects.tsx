@@ -10,14 +10,14 @@ export function OtherProjects({ currentSlug }: OtherProjectsProps) {
 
   return (
     <div className="px-5 md:px-15 border-t border-foreground/10 pt-10">
-      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/40 uppercase mb-6">
+      <h2 className="text-[13px] font-semibold tracking-[2px] text-foreground/65 uppercase mb-6">
         Other Projects
       </h2>
       <div className="flex gap-4">
         {others.map((p) => {
           const isDark = !!p.textColor
           const fg = p.textColor ?? 'var(--foreground)'
-          const fgMuted = isDark ? 'rgba(255,255,255,0.5)' : 'color-mix(in srgb, var(--foreground) 50%, transparent)'
+          const fgMuted = isDark ? 'rgba(255,255,255,0.5)' : 'color-mix(in srgb, var(--foreground) 65%, transparent)'
 
           return (
             <Link

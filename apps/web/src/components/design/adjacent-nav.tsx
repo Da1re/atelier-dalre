@@ -23,13 +23,13 @@ export function AdjacentNav({ prev, next }: AdjacentNavProps) {
           transitionTypes={["nav-back"]}
           className={CARD_CLASS}
         >
-          <span className="text-[11px] tracking-[2px] uppercase text-foreground/40">
+          <span className="text-[11px] tracking-[2px] uppercase text-foreground/65">
             ← Previous
           </span>
           <span className="text-base text-foreground group-hover:text-primary transition-colors">
             {prev.name}
           </span>
-          <span className="text-[12px] text-foreground/40">{prev.desc}</span>
+          <span className="text-[12px] text-foreground/65">{prev.desc}</span>
         </Link>
       ) : (
         <div />
@@ -40,13 +40,13 @@ export function AdjacentNav({ prev, next }: AdjacentNavProps) {
           transitionTypes={["nav-forward"]}
           className={`${CARD_CLASS} md:text-right`}
         >
-          <span className="text-[11px] tracking-[2px] uppercase text-foreground/40">
+          <span className="text-[11px] tracking-[2px] uppercase text-foreground/65">
             Next →
           </span>
           <span className="text-base text-foreground group-hover:text-primary transition-colors">
             {next.name}
           </span>
-          <span className="text-[12px] text-foreground/40">{next.desc}</span>
+          <span className="text-[12px] text-foreground/65">{next.desc}</span>
         </Link>
       ) : (
         <div />

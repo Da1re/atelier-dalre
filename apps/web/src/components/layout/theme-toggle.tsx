@@ -20,7 +20,7 @@ export const ThemeToggle = () => {
     <button
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="w-8 h-8 flex items-center justify-center text-foreground/40 hover:text-foreground transition-colors cursor-pointer"
+      className="w-8 h-8 flex items-center justify-center text-foreground/65 hover:text-foreground transition-colors cursor-pointer"
       aria-label="테마 전환"
     >
       {isDark ? (
