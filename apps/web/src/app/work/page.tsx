@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ProjectMark } from "@/components/shared/project-mark";
+import { ScrapInitialTitle } from "@/components/shared/scrap-initial-title";
 import {
   HERO_PROJECT,
   LARGE_PROJECTS,
@@ -29,12 +30,12 @@ export default function WorkPage() {
   return (
     <div className="pt-30 px-5 md:px-15 pb-25 max-w-screen-2xl mx-auto w-full">
       <div className="mb-20">
-        <h1
+        <ScrapInitialTitle
+          title="Work"
+          paper="news"
           className="font-normal tracking-[-3px] md:tracking-[-5px] text-foreground leading-[0.9]"
           style={{ fontSize: "clamp(56px, 10vw, 100px)" }}
-        >
-          Work
-        </h1>
+        />
         <p className="text-xl text-foreground/65 mt-5">
           {PROJECTS.length}개의 프로젝트 — 프론트엔드 개발자로서의 기록
         </p>
