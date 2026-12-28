@@ -10,6 +10,7 @@ import {
   TechStackSection,
 } from '@/components/project-detail'
 import { SIDE_PROJECTS } from '@/models/side-project-data'
+import { pageMetadata } from '@/models/site-meta'
 
 export function generateStaticParams() {
   return SIDE_PROJECTS.map((p) => ({ slug: p.slug }))
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: SideProjectDetailPageProps) {
   const { slug } = await params
   const project = SIDE_PROJECTS.find((p) => p.slug === slug)
   if (!project) return { title: 'Side Projects | Dalre' }
-  return { title: `${project.title} | Dalre`, description: project.subtitle }
+  return pageMetadata(`${project.title} | Dalre`, project.subtitle)
 }
 
 export default async function SideProjectDetailPage({ params }: SideProjectDetailPageProps) {

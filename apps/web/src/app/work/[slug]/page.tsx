@@ -9,6 +9,7 @@ import {
   TechStackSection,
 } from '@/components/project-detail'
 import { PROJECTS } from '@/models/project-data'
+import { pageMetadata } from '@/models/site-meta'
 import { OtherProjects } from './other-projects'
 
 export function generateStaticParams() {
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: WorkDetailPageProps) {
   const { slug } = await params
   const project = PROJECTS.find((p) => p.slug === slug)
   if (!project) return { title: 'Work | Dalre' }
-  return { title: `${project.title} | Dalre`, description: project.subtitle }
+  return pageMetadata(`${project.title} | Dalre`, project.subtitle)
 }
 
 export default async function WorkDetailPage({ params }: WorkDetailPageProps) {

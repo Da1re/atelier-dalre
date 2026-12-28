@@ -1,10 +1,11 @@
 import { SIDE_PROJECTS } from "@/models/side-project-data";
+import { pageMetadata } from "@/models/site-meta";
 import { SideProjectCard } from "./side-project-card";
 
-export const metadata = {
-  title: "Side Projects | Dalre",
-  description: "유수빈이 직접 기획하고 만든 개인 프로젝트",
-};
+export const metadata = pageMetadata(
+  "Side Projects | Dalre",
+  "유수빈이 직접 기획하고 만든 개인 프로젝트",
+);
 
 export default function SideProjectsPage() {
   return (

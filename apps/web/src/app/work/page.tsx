@@ -6,11 +6,9 @@ import {
   PROJECTS,
 } from "@/models/project-data";
 import type { Project } from "@/models/project";
+import { pageMetadata } from "@/models/site-meta";
 
-export const metadata = {
-  title: "Work | Dalre",
-  description: "유수빈의 프로젝트 경험",
-};
+export const metadata = pageMetadata("Work | Dalre", "유수빈의 프로젝트 경험");
 
 const getColors = (project: Project) => {
   const isDark = !!project.textColor;
