@@ -2,6 +2,7 @@ import { AdjacentNav } from "@/components/design/adjacent-nav";
 import { DesignNoteList } from "@/components/design/design-note-list";
 import { SelectionTitle } from "@/components/design/selection-title";
 import { StatusBadge } from "@/components/design/status-badge";
+import { HIGHLIGHT_SWIPE } from "@/components/shared/constants/highlight";
 import {
   ALL_COMPONENTS,
   COMPONENT_GROUPS,
@@ -65,7 +66,7 @@ export default async function DesignDetailPage({ params }: Props) {
           <Link
             href="/design"
             transitionTypes={["nav-back"]}
-            className="text-[13px] text-foreground/65 hover:text-foreground transition-colors"
+            className={clsx("cursor-pointer text-[13px] text-foreground/65 hover:text-foreground", HIGHLIGHT_SWIPE)}
           >
             ← Design System 목록으로
           </Link>

@@ -2,6 +2,7 @@ import { AdjacentNav } from "@/components/design/adjacent-nav";
 import { DesignNoteList } from "@/components/design/design-note-list";
 import { RelatedComponents } from "@/components/design/related-components";
 import { SelectionTitle } from "@/components/design/selection-title";
+import { HIGHLIGHT_SWIPE } from "@/components/shared/constants/highlight";
 import {
   SYSTEM_TOPICS,
   getAdjacentTopics,
@@ -9,6 +10,7 @@ import {
   type SystemTopic,
 } from "@/models/design-topics";
 import { pageMetadata } from "@/models/site-meta";
+import clsx from "clsx";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -56,7 +58,7 @@ export default async function SystemTopicPage({ params }: Props) {
           <Link
             href="/design"
             transitionTypes={["nav-back"]}
-            className="text-[13px] text-foreground/65 hover:text-foreground transition-colors"
+            className={clsx("cursor-pointer text-[13px] text-foreground/65 hover:text-foreground", HIGHLIGHT_SWIPE)}
           >
             ← Design System 목록으로
           </Link>
