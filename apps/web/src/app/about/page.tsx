@@ -1,7 +1,8 @@
 import { SectionOtherProjects } from "@/components/sections/section-other-projects";
 import { pageMetadata } from "@/models/site-meta";
-import Image from "next/image";
-import { CAREER, CERTIFICATIONS, EDUCATION, SKILLS } from "./models";
+import { CertificationList } from "./certification-list";
+import { EducationList } from "./education-list";
+import { CAREER, SKILLS } from "./models";
 
 export const metadata = pageMetadata("About | Dalre", "유수빈 — FE Developer");
 
@@ -88,84 +89,8 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* 자격/어학/수상 */}
-      <div className="mb-20">
-        <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase mb-8">
-          Certifications
-        </h2>
-        <ul className="border-t border-foreground/10">
-          {CERTIFICATIONS.map((c) => (
-            <li
-              key={c.name}
-              className="border-b border-foreground/10 py-6 flex items-center justify-between"
-            >
-              <div className="flex items-center gap-3">
-                <span className="w-4 h-4 flex items-center justify-center shrink-0">
-                  {c.pinned && (
-                    <Image
-                      src="/images/star-icon.svg"
-                      alt="pinned"
-                      width={16}
-                      height={16}
-                      className="w-4 h-4"
-                    />
-                  )}
-                </span>
-                <div>
-                  <p
-                    className={`text-lg  tracking-[-0.5px] ${c.pinned ? "text-primary font-semibold" : "text-foreground"}`}
-                  >
-                    {c.name}
-                  </p>
-                  {c.issuer && (
-                    <p className="text-sm text-foreground/65 mt-0.5">
-                      {c.issuer}
-                    </p>
-                  )}
-                </div>
-              </div>
-              <p className="text-xs text-foreground/65 font-mono">{c.date}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      {/* 학력 */}
-      <div className="mb-20">
-        <div className="flex items-center gap-4 mb-8">
-          <h2 className="text-[13px] font-semibold tracking-[3px] text-foreground/65 uppercase">
-            Education
-          </h2>
-          <span className="text-[12px] font-semibold px-3 py-1 rounded-full border border-foreground/20 text-foreground/65">
-            대학원(석사) 재학 중
-          </span>
-        </div>
-        <ul className="border-t border-foreground/10">
-          {EDUCATION.map((e) => (
-            <li
-              key={e.school}
-              className="border-b border-foreground/10 py-6 flex items-center justify-between"
-            >
-              <div className="flex items-center gap-6">
-                <div>
-                  <p className="text-lg font-normal text-foreground tracking-[-0.5px]">
-                    {e.school}
-                  </p>
-                  <p className="text-sm text-foreground/65 mt-0.5">
-                    {e.major} · {e.degree}
-                    {e.gpa && (
-                      <span className="ml-2 text-xs font-mono">
-                        GPA {e.gpa}
-                      </span>
-                    )}
-                  </p>
-                </div>
-              </div>
-              <p className="text-xs text-foreground/65 font-mono">{e.period}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
+      <CertificationList />
+      <EducationList />
 
       <SectionOtherProjects />
     </div>
