@@ -19,7 +19,7 @@ export default function AboutPage() {
         </h1>
         <div className="max-w-2xl">
           <p className="text-xl text-foreground leading-[1.7] mb-4">
-            <span className="text-primary font-semibold">
+            <span className="bg-[linear-gradient(100deg,#fff19a00,#fff19a_2%,#ffe97c_50%,#fff19a_98%,#fff19a00)] bg-no-repeat bg-[position:0_88%] bg-[length:100%_58%] px-[.06em] font-semibold [box-decoration-break:clone] transition-[background-size] delay-300 duration-800 ease-[cubic-bezier(.3,.8,.3,1)] starting:bg-[length:0%_58%] motion-reduce:transition-none dark:bg-[length:100%_100%] dark:text-[#111] dark:delay-0 dark:duration-500 dark:starting:bg-[length:0%_100%]">
               디자인 시스템과 공통 모듈을 만들고 운영하는 FE 개발자
             </span>
             입니다.
