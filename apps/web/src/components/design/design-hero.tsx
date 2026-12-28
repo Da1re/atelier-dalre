@@ -1,3 +1,4 @@
+import { ScrapInitialTitle } from "@/components/shared/scrap-initial-title";
 import {
   ALL_COMPONENTS,
   COMPONENT_GROUPS,
@@ -14,12 +15,12 @@ const STATS = [
 export function DesignHero() {
   return (
     <div className="mb-16 border-b border-foreground/10 pb-15">
-      <h1
+      <ScrapInitialTitle
+        title="Design System"
+        paper="dots"
         className="font-normal tracking-[-2px] md:tracking-[-4px] text-foreground leading-none mb-6"
         style={{ fontSize: "clamp(36px, 7vw, 80px)" }}
-      >
-        Design System
-      </h1>
+      />
       <p className="text-base text-foreground/65 max-w-2xl leading-[1.8]">
         <Link
           href="https://www.krds.go.kr/html/site/index.html"

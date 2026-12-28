@@ -45,7 +45,7 @@ function sameTones(a: HeaderTones, b: HeaderTones) {
 
 export function useHeaderTones(paused: boolean) {
   const pathname = usePathname();
-  const logoRef = useRef<HTMLImageElement>(null);
+  const logoRef = useRef<HTMLSpanElement>(null);
   const navRef = useRef<HTMLElement>(null);
   const iconsRef = useRef<HTMLDivElement>(null);
   const [measured, setMeasured] = useState<HeaderTones | null>(null);

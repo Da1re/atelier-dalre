@@ -1,6 +1,8 @@
 "use client";
 
+import clsx from "clsx";
 import Link from "next/link";
+import { HIGHLIGHT_SWIPE } from "@/components/shared/constants/highlight";
 import { PROJECTS } from "@/models/project-data";
 import type { Project } from "@/models/project";
 
@@ -18,11 +20,11 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
       <div className="grid grid-cols-12 gap-6 md:gap-10">
           <div className="col-span-12 md:col-span-3 flex flex-col justify-between gap-6">
             <div>
-              <p className="text-[10px] font-semibold tracking-[3px] uppercase text-foreground/65 mb-3">
+              <p className="font-mono text-[10px] font-medium tracking-[.12em] uppercase text-foreground/65 mb-3">
                 Selected Work
               </p>
               <h3
-                className="font-normal tracking-[-1px] md:tracking-[-2px] text-foreground leading-[0.95]"
+                className="font-mono font-normal tracking-[-.07em] text-foreground leading-[0.95]"
                 style={{ fontSize: "clamp(28px, 3.5vw, 48px)" }}
               >
                 Work
@@ -34,7 +36,10 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
             <Link
               href="/work"
               onClick={onItemClick}
-              className="inline-flex items-center gap-2 text-[12px] font-semibold tracking-[1px] uppercase text-foreground hover:opacity-60 transition-opacity self-start border-b border-foreground/30 pb-1"
+              className={clsx(
+                "inline-flex items-center gap-2 text-[12px] font-semibold tracking-[1px] uppercase text-foreground self-start border-b border-foreground/30 pb-1 cursor-pointer dark:bg-[length:0%_100%] dark:duration-200 dark:hover:bg-[length:100%_100%]",
+                HIGHLIGHT_SWIPE,
+              )}
             >
               모두 보기 <span aria-hidden>↗</span>
             </Link>
@@ -49,7 +54,7 @@ export const MegaMenuWork = ({ onItemClick }: Props) => {
                 className="group relative rounded-[10px] overflow-hidden p-5 min-h-44 md:min-h-52 flex flex-col justify-between transition-all duration-200 hover:scale-[1.015]"
                 style={{ backgroundColor: project.coverColor }}
               >
-                <span className="text-[10px] font-semibold tracking-[2px] uppercase text-foreground/65">
+                <span className="font-mono text-[10px] font-medium tracking-[.12em] uppercase text-foreground/65">
                   {project.tag}
                 </span>
                 <div>

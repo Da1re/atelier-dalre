@@ -6,7 +6,6 @@ import { useHideOnScroll } from "@/hooks/use-hide-on-scroll";
 import { useMegaMenu } from "@/hooks/use-mega-menu";
 import type { MegaMenuKey } from "@/hooks/use-mega-menu";
 import clsx from "clsx";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -40,13 +39,13 @@ const TONE_CLASS: Record<HeaderTone, string> = {
   auto: "",
 };
 
-const LOGO_TONE_CLASS: Record<HeaderTone, string> = {
-  dark: "invert",
-  photo:
-    "invert drop-shadow-[0_0_2px_rgba(20,16,8,0.7),0_1px_8px_rgba(20,16,8,0.45)]",
-  light: "",
-  auto: "dark:invert",
-};
+const LOGO_LETTERS = [
+  { char: "d", tilt: "-translate-y-[2px] -rotate-8" },
+  { char: "a", tilt: "translate-y-[2px] rotate-6" },
+  { char: "l", tilt: "-translate-y-[3px]" },
+  { char: "r", tilt: "translate-y-px rotate-10" },
+  { char: "e", tilt: "-translate-y-px -rotate-10" },
+];
 
 function isActivePath(pathname: string, path: string) {
   return path === "/" ? pathname === "/" : pathname.startsWith(path);
@@ -144,7 +143,7 @@ export const Header = () => {
 };
 
 interface HeaderLogoProps {
-  ref: Ref<HTMLImageElement>;
+  ref: Ref<HTMLSpanElement>;
   tone: HeaderTone;
   onClick: () => void;
 }
@@ -152,19 +151,21 @@ interface HeaderLogoProps {
 function HeaderLogo({ ref, tone, onClick }: HeaderLogoProps) {
   return (
     <Link href="/" className="w-37.5 shrink-0" onClick={onClick}>
-      <span className="py-0 px-px">
-        <Image
-          ref={ref}
-          src="/images/logo/main-logo.png"
-          alt="메인 로고"
-          width={338}
-          height={70}
-          className={clsx(
-            "w-23.75 h-auto transition-[filter] duration-300",
-            LOGO_TONE_CLASS[tone],
-          )}
-        />
+      <span
+        ref={ref}
+        aria-hidden="true"
+        className={clsx(
+          "inline-flex items-center font-lexend text-[21px] leading-none font-semibold tracking-[-.03em] whitespace-nowrap text-foreground transition-[color,filter] duration-300",
+          TONE_CLASS[tone],
+        )}
+      >
+        {LOGO_LETTERS.map(({ char, tilt }) => (
+          <span key={char} className={clsx("inline-block", tilt)}>
+            {char}
+          </span>
+        ))}
       </span>
+      <span className="sr-only">Dalre 홈</span>
     </Link>
   );
 }
@@ -215,7 +216,7 @@ function DesktopNav({
                 href={item.path}
                 onClick={closeNow}
                 className={clsx(
-                  "group inline-flex flex-col items-center gap-1.5 px-5 py-2.5 text-[13px] font-medium tracking-tight transition-colors",
+                  "group inline-flex flex-col items-center gap-1.5 px-5 py-2.5 font-mono text-[13px] font-medium tracking-[-.02em] transition-colors",
                   highlight
                     ? "text-foreground"
                     : "text-foreground/65 hover:text-foreground",
@@ -315,7 +316,7 @@ function MobileNav({ open, onClose }: MobileNavProps) {
           {MENU_LIST.map((item) => {
             const active = isActivePath(pathname, item.path);
             const itemClass = clsx(
-              "block text-[32px] font-normal tracking-[-1px] py-2 rounded-md transition-colors duration-200 cursor-pointer bg-transparent border-0 text-left w-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary",
+              "block font-mono text-[27px] font-medium tracking-[-.05em] py-2 rounded-md transition-colors duration-200 cursor-pointer bg-transparent border-0 text-left w-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary",
               active ? "text-primary" : "text-foreground/70 hover:text-primary",
             );
 
