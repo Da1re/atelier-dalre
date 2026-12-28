@@ -29,7 +29,7 @@ export function HeroNote() {
       >
         <PaperOverlay />
         <p className="font-bold">안녕하세요! ♪(´▽｀)</p>
-        <p>FE Developer 유수빈입니다.</p>
+        <p>디자인 시스템과 공통 모듈을 만들고 운영하는 FE 개발자 유수빈입니다.</p>
         <p className="mt-(--lh) font-mono text-[11px] tracking-[0] text-[rgba(43,42,36,0.72)] [@media(max-width:760px)]:text-[9.5px]">
           Frontend · 4년 차 · 2022~
           <br />
